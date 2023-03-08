@@ -5,6 +5,7 @@ Commit #8057b52898537aed42561163e7dbcbc111dd5ded only adds ~ in front of each im
 Commit #c38b05afcbffe580c1e3d0ae8b4a8dccc1f93a8c switched all images from assets to public/statics in order to use Quasar static assets handling
 
 https://quasar.dev/quasar-cli-webpack/handling-assets
+
 https://v0-14.quasar-framework.org/guide/app-handling-static-assets.html
 
 ------------------------------------------------------------------
