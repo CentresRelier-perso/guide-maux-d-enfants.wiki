@@ -48,6 +48,9 @@ résoudre le problème des images
 -> 2 solutions :
 - préfixer les url (absolues) du symbole ~
 - transformer les assets en assets statics (public/statics), éventuellement remove les autres si useless ;
+
 exporter le basePath dans un fichier config -> ou dans routes ? ou faire quelque chose comme ça ? ;
+
 installer un serveur pour pouvoir tester les builds sans passer par Quasar ;
+
 passer les propriétés de l'objet organismes en français pour éviter les confusions ;
