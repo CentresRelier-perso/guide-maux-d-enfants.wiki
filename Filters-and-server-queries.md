@@ -11,8 +11,8 @@ Le filtrage est effectué côté serveur, en fonction des filtres sélectionnés
 - http://guide-maux-d-enfants.centresrelier.org/api/organismes?populate=*&filters[$and][0][ages][age][$eq]=Coll%C3%A8ge&filters[$and][1][ages][age][$eq]=Lyc%C3%A9e
 -> renvoie tous les organismes dont l'âge correspond à "Collège" et "Lycée".
 
-- http://guide-maux-d-enfants.centresrelier.org/api/organismes?populate=*&filters[$and][0][thematiques][thematiques][$contains]=Addiction&filters[$and][1][thematiques][thematiques][$contains]=Sexualité
--> renvoie tous les organismes qui ont pour thématique "Addiction" et "Sexualité".
+- http://guide-maux-d-enfants.centresrelier.org/api/organismes?populate=*&filters[%24and][0][thematiques][thematiques][%24contains]=Addiction&filters[%24and][1][thematiques][thematiques][%24contains]=Violence
+-> renvoie tous les organismes qui ont pour thématique "Addiction" et "Violence".
 
 - http://guide-maux-d-enfants.centresrelier.org/api/organismes?populate=*&filters[$or][0][commune][$eqi]=Grenoble&filters[$or][1][code_postal][$eqi]=Grenoble
 -> renvoie tous les organismes dont la commune correspond à "Grenoble" ou dont le code postal correspond à "Grenoble".
